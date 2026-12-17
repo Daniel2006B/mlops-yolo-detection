@@ -1,0 +1,6 @@
+outs:
+- md5: f86b430e79b9a80a511f6c273b220e42.dir
+  size: 107404
+  nfiles: 6
+  hash: md5
+  path: metrics

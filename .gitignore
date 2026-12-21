@@ -33,3 +33,7 @@ data/processed/
 
 # Smoke test downloaded image
 bus.jpg
+
+data/mlflow-local/
+
+data/mlflow-server/

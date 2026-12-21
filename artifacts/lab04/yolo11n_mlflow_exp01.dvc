@@ -1,0 +1,6 @@
+outs:
+- md5: a076948d5529b532113ec9e10f5eadc1.dir
+  size: 11074935
+  nfiles: 7
+  hash: md5
+  path: yolo11n_mlflow_exp01

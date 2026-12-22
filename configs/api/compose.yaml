@@ -1,0 +1,19 @@
+services:
+  api:
+    image: yolo-lab06-api:local
+    build:
+      context: ../..
+      dockerfile: configs/api/Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - type: bind
+        source: ../../artifacts/lab03/model/best.pt
+        target: /app/models/best.pt
+        read_only: true
+        bind:
+          create_host_path: false
+      - predictions:/app/output
+
+volumes:
+  predictions:
